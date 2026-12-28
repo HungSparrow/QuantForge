@@ -1,0 +1,7 @@
+# Local data (Parquet, replay files) — never commit
+data/*
+!data/.gitkeep
+
+# Build output & secrets
+build/
+.env
